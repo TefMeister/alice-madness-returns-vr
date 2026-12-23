@@ -1,6 +1,8 @@
 # Research index
 
-**Last `/gr` pass: 2026-11-14 (check-ins beside the Keeper's sweep of the same day) — CHECK-IN.** Inbox empty; watch check only: no VR mod found (only the MadnessPatch and DRM-fix flat mods). Nothing new.
+**Last `/gr` pass: 2026-12-23 — CHECK-IN.** Inbox empty; watch check only: no VR mod found (one web search, one GitHub search); the community patch MadnessPatch reached 4.0.7 (2026-12-07). Nothing new for our own work.
+
+_Previous: **Last `/gr` pass: 2026-11-14 (check-ins beside the Keeper's sweep of the same day) — CHECK-IN.** Inbox empty; watch check only: no VR mod found (only the MadnessPatch and DRM-fix flat mods). Nothing new._
 
 _Previous: **Last `/gr` pass: 2026-11-07 (estate sweep) — CHECK-IN.** Inbox empty; watch check only (web and GitHub search): no Alice VR mod found, only flat fixes (MadnessPatch, a DRM fix). Nothing new._
 
