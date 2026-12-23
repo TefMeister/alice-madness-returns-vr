@@ -1,5 +1,11 @@
 # Alice: Madness Returns VR
 
+> ### ⏸️ Paused (2026-12-12)
+>
+> **A VR mod for Alice: Madness Returns is being made by someone else.**
+>
+> Work on this project is paused. Everything here stays as it was for anyone who wants to read it.
+
 A VR conversion mod for **Alice: Madness Returns (2011)** — the goal is stereo
 rendering and 6DOF head tracking, and ideally motion-controlled combat, built
 on the game's **Unreal Engine 3** foundation.
@@ -23,9 +29,7 @@ on the game's **Unreal Engine 3** foundation.
 Alice: Madness Returns runs on Unreal Engine 3, so this project starts from
 the general shape of a UE3 VR conversion: locate the camera/projection
 delivery, get stereo rendering with a per-eye view offset, then layer head
-tracking and (eventually) motion-controlled combat on top. Nothing has been
-reverse-engineered yet — this repository was created to get the project
-structure in place before that work begins. The real goal, as with all of our
+tracking and (eventually) motion-controlled combat on top. The real goal, as with all of our
 projects, is the knowledge gained on the way there, written down and shared so
 anyone can do the same for any game — see the
 [engine dossier](../engine-research/)
