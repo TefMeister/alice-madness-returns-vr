@@ -1,5 +1,11 @@
 # alice-madness-returns-vr
 
+> ### ⏸️ Paused (2026-12-12)
+>
+> **A VR mod for Alice: Madness Returns is being made by someone else.**
+>
+> Work on this project is paused. Everything here stays as it was for anyone who wants to read it.
+
 **Alice: Madness Returns** — a flat-to-VR modding project.
 
 Consolidated on 2026-08-30: each folder below used to be one of this project's
